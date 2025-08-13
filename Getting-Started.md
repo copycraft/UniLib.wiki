@@ -6,7 +6,7 @@ This page covers how to add UniLib to your mod using **JitPack** and how to init
 
 ## 1. Adding UniLib via JitPack
 
-Add the JitPack repository to your `build.gradle`:
+Add the JitPack repository to your `build.gradle` for Fabric:
 
 ```gradle
 repositories {
