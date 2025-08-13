@@ -38,4 +38,5 @@ The library automatically looks for a texture at the normal
 assets.yourMod.textures
 ``` 
 location.
+
 You dont even need to add models since UniLib automatically makes the Models, ItemModels and Blockstates.
