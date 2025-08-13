@@ -31,3 +31,20 @@ dependencies {
     modImplementation "com.github.copycraft:unilib:1.21.1-SNAPSHOT"
 }
 ```
+
+## 2. Basic Initialization
+
+In your mod’s main class:
+
+```java
+import com.yourpackage.yourMod.YourMod;
+
+public class ExampleMod {
+    private final Unilib unilib = new Unilib("yourmod");
+
+    public void onInitialize() {
+        unilib.init();
+    }
+}
+```
+To initialize UniLib.
